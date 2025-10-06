@@ -1,0 +1,20 @@
+*{
+    margin: 0%;
+}
+.container{
+    background-color: blueviolet;
+    display: flex;/* ele serve para ativar as caixas flexbox(flexives) display ativa o flex */
+    height: 700px;
+    flex-direction:row;/* ele define a direçao do eixo principal*/
+    
+/* ele separa um do outro itens gap:*/
+  align-items: ; /* ele faz a mesma coisa que justify-content so que deitado */
+}
+.item{
+    border: 1px solid orange;
+    flex: ;/* apartir do flex for ativado podemos ativar o auto*/
+    padding:30px;
+   
+    
+    
+}
